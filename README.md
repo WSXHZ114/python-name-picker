@@ -51,7 +51,7 @@ python src/Main.py
 
 ### 方式二：运行打包好的 exe（推荐）
 
-1. 下载本仓库（Code → Download ZIP，或者 `git clone`）
+1. 下载本仓库（Code → Download ZIP）
 2. 双击 `run.bat` 即可运行
 3. 第一次运行会在 `Main.exe` 同目录创建 `Names.txt`、`Name-Count.txt`
 4. 在 `Names.txt` 中填入名单，每行一个，格式为 `姓名-性别-年龄`
